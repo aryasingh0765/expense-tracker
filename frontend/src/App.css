@@ -1,0 +1,89 @@
+/* GLOBAL */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  transition: 0.3s;
+}
+
+/* DARK */
+body.dark {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: white;
+}
+
+/* LIGHT */
+body.light {
+  background: #f8fafc;
+  color: #111827;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 220px;
+  height: 100vh;
+  padding: 20px;
+  position: fixed;
+}
+
+/* DARK SIDEBAR */
+body.dark .sidebar {
+  background: rgba(255,255,255,0.05);
+  color: white;
+}
+
+/* LIGHT SIDEBAR */
+body.light .sidebar {
+  background: white;
+  color: black;
+}
+
+/* CARD */
+.card {
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 15px;
+}
+
+/* DARK CARD */
+body.dark .card {
+  background: rgba(255,255,255,0.05);
+}
+
+/* LIGHT CARD */
+body.light .card {
+  background: white;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+/* INPUT */
+input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+/* LIGHT INPUT */
+body.light input {
+  background: #f1f5f9;
+  border: 1px solid #ddd;
+}
+
+/* BUTTON */
+.primary {
+  background: #3b82f6;
+  color: white;
+}
+
+/* TOGGLE BUTTON */
+.theme-toggle {
+  position: fixed;
+  top: 15px;
+  right: 20px;
+  z-index: 1000;
+  padding: 10px 16px;
+  border-radius: 20px;
+  border: none;
+  background: #3b82f6;
+  color: white;
+  cursor: pointer;
+}
